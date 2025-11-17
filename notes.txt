@@ -1,0 +1,5 @@
+Notes:
+- This project is intentionally simple and made to be a starting point.
+- For production: use HTTPS, proper input validation, CSRF protection, and stricter file upload checks.
+- Consider adding pagination, search, and filtering for large data sets.
+- To generate weekly/monthly reports, use queries grouping by YEAR(tanggal), WEEK(tanggal) or MONTH(tanggal).
